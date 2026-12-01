@@ -1,5 +1,5 @@
 // Na etapa 10, troque pelo link do seu backend na Vercel, sem barra no final.
-const urlBackend = "https://backmusicas.vercel.app/"
+const urlBackend = "https://backmusicas.vercel.app"
 
 const parametros = new URLSearchParams(window.location.search)
 const id = parametros.get("id")
