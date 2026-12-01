@@ -1,5 +1,5 @@
 // Na etapa 10, troque pelo link do seu backend na Vercel, sem barra no final.
-const urlBackend = "http://localhost:3000"
+const urlBackend = "https://backmusicas.vercel.app/"
 
 const listaMusicas = document.getElementById("listaMusicas")
 
